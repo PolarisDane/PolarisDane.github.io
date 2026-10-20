@@ -1,16 +1,21 @@
 {% include base_path %}
 
+{% comment %}Previous/next post links. A side with no post stays empty instead of showing a disabled button.{% endcomment %}
 {% if page.previous or page.next %}
-  <nav class="pagination">
+  <nav class="pagination post-nav">
     {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <a href="{{ base_path }}{{ page.previous.url }}" class="post-nav__link post-nav__link--prev">
+        <span class="post-nav__label">&larr; {{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</span>
+        <span class="post-nav__title">{{ page.previous.title | markdownify | strip_html | strip }}</span>
+      </a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <span></span>
     {% endif %}
     {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
-    {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      <a href="{{ base_path }}{{ page.next.url }}" class="post-nav__link post-nav__link--next">
+        <span class="post-nav__label">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }} &rarr;</span>
+        <span class="post-nav__title">{{ page.next.title | markdownify | strip_html | strip }}</span>
+      </a>
     {% endif %}
   </nav>
 {% endif %}
