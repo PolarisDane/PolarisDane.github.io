@@ -274,3 +274,7 @@ $accent-soft: rgba(15, 118, 110, 0.12);
   .post-nav { grid-template-columns: 1fr; }
   .post-nav__link--next { grid-column: 1; }
 }
+
+/* view counter next to the read time on blog posts */
+.post-views { white-space: nowrap; }
+.post-views .fa-eye { margin-left: 0.15em; }

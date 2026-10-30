@@ -1,0 +1,6 @@
+{% comment %}
+  Per-post view counter via Vercount (busuanzi-compatible, no account needed).
+  Only active in production builds (GitHub Pages), so local previews are not counted.
+  The container stays hidden until the count loads, so nothing shows if the service is down.
+{% endcomment %}
+{% if jekyll.environment == "production" %}<span id="vercount_container_page_pv" class="post-views" style="display: none"> · <i class="fas fa-eye" aria-hidden="true"></i> <span id="vercount_value_page_pv"></span> views</span><script defer src="https://events.vercount.one/js"></script>{% endif %}
