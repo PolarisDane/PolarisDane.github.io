@@ -1,0 +1,129 @@
+%-------------------------
+% Current CV. Build:  cd _cv && tectonic -X compile cv.tex && cp cv.pdf ../files/CV.pdf
+% Content mirrors the homepage (_data/*.yml); keep the two in sync.
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+\input{preamble}
+\addtolength{\topmargin}{-12pt}
+
+% red placeholder for facts still to be confirmed; must not appear in the published PDF
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[#1]}}}
+\newcommand{\resumeTopic}[1]{\resumeText{Research Topic: #1}\vspace{-4pt}}  % followed by a bullet list; add \vspace{4pt} if not
+\newcommand{\me}{\textbf{Yixing Chen}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Yixing Chen} \\ \vspace{6pt}
+    \small \faHome\ \ulink{https://polarisdane.github.io}{polarisdane.github.io} \quad
+    \faEnvelope\ \ulink{mailto:yic202@ucsd.edu}{yic202@ucsd.edu} \quad
+    \faGithub\ \ulink{https://github.com/PolarisDane}{github.com/PolarisDane} \quad
+    \faGraduationCap\ \ulink{https://scholar.google.com/citations?user=jLvVf8AAAAAJ&hl=en}{Google Scholar}
+\end{center}
+
+%-----------RESEARCH INTERESTS-----------
+\section{Research Interests}
+  \resumeSubHeadingListStart
+    \resumeText{Building AI systems that learn by interacting with the world and keep getting better on their own: \textbf{real-world AI}, \textbf{self-improving AI}, and \textbf{reinforcement learning}.}
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California San Diego (UCSD)}{San Diego, CA, USA}
+      {Ph.D. Student, advised by Prof. \ulink{https://lianhui.ucsd.edu/}{Lianhui Qin}}{Sept. 2026 - Expected June 2030}
+    \resumeSubheading
+      {Shanghai Jiao Tong University (SJTU)}{Shanghai, China}
+      {Bachelor of Computer Science}{Sept. 2022 - June 2026}
+      \resumeItemListStart
+        \resumeItem{Member of ACM Honor Class, an elite CS program for top 5\% talented students}
+        \resumeItem{GPA: 3.9}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+  \resumeSubHeadingListStart
+    \resumeText{\textit{* denotes equal contribution.}}
+    \resumeText{\textbf{Co-Evolving Acting and Forecasting for Language Agents} \\
+      Haofei Yu*, \me*, Yining Zhao, Xuyan Ye, Yuxiang Liu, Zhigang Hua, Yan Xie, Shuang Yang, Jiaxuan You \\
+      \textit{Under review}, 2026. \ulink{https://arxiv.org/abs/2610.20597}{[Paper]} \ulink{https://github.com/ulab-uiuc/CoPE}{[Code]} \ulink{https://polarisdane.github.io/posts/2026/10/cope/}{[Blog]}}
+    \resumeText{\textbf{Multi-Agent Evolve: LLM Self-Improve through Co-evolution} \\
+      \me*, Yiding Wang*, Siqi Zhu, Haofei Yu, Tao Feng, Muhan Zhang, Mostofa Patwary, Jiaxuan You \\
+      \textit{EMNLP 2026}. \ulink{https://arxiv.org/abs/2510.23595}{[Paper]} \ulink{https://github.com/ulab-uiuc/Multi-agent-evolve}{[Code]}}
+    \resumeText{\textbf{ArtGS: 3D Gaussian Splatting for Interactive Visual-Physical Modeling and Manipulation of Articulated Objects} \\
+      Qiaojun Yu*, Xibin Yuan*, Yu Jiang*, Junting Chen, Dongzhe Zheng, Ce Hao, Yang You, \me, Yao Mu, Liu Liu, Cewu Lu \\
+      \textit{IROS 2025}. \ulink{https://arxiv.org/abs/2507.02600}{[Paper]} \ulink{https://sites.google.com/view/artgs/home}{[Project]}}
+    \resumeText{\textbf{KETA: Kinematic-Phrases-Enhanced Text-to-Motion Generation via Fine-grained Alignment} \\
+      Yu Jiang*, \me*, Xingyang Li* \\
+      \textit{IJCNN 2025}. \ulink{https://arxiv.org/abs/2501.15058}{[Paper]}}
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Q-Lab, UC San Diego}{San Diego, CA, USA}
+      {Ph.D. Student, advised by Prof. \ulink{https://lianhui.ucsd.edu/}{Lianhui Qin}}{Sept. 2026 - Present}
+      \resumeTopic{World models, AI interaction with the world, reinforcement learning, and reasoning.}
+      \vspace{4pt}
+    \resumeSubheading
+      {\href{https://www.spirit-ai.com/}{Spirit AI}}{Beijing, China}
+      {Research Intern}{June 2026 - Aug. 2026}
+      \resumeTopic{Robotics simulation.}
+      \resumeItemListStart
+        \resumeItem{Debugged critical issues in the company's codebase.}
+        \resumeItem{Policy contributor to \ulink{https://arxiv.org/abs/2607.04434}{RoboDojo}, a unified sim-and-real benchmark for evaluating generalist robot manipulation policies.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {\href{https://ulab-uiuc.github.io/}{U Lab}, University of Illinois Urbana-Champaign}{Urbana, IL, USA}
+      {Research Intern, advised by Prof. Jiaxuan You}{Aug. 2025 - Dec. 2025}
+      \resumeTopic{LLMs and multi-agent systems.}
+      \resumeItemListStart
+        \resumeItem{Proposed Multi-Agent Evolve (EMNLP 2026, co-first author): a Proposer, Solver and Judge instantiated from one LLM co-evolve through reinforcement learning, improving reasoning without human-curated data.}
+        \resumeItem{Co-led CoPE (under review, co-first author): language agents learn to forecast their own future actions alongside RL, improving sample efficiency by up to 2.0$\times$ over GRPO.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {\href{https://mvig-rhos.com/}{RHOS Lab}, Machine Vision and Intelligence Group, SJTU}{Shanghai, China}
+      {Research Assistant, advised by Prof. \ulink{https://dirtyharrylyl.github.io/}{Yonglu Li} and Prof. \ulink{https://www.mvig.org/}{Cewu Lu}}{July 2024 - June 2026}
+      \resumeTopic{Robot manipulation and benchmarking.}
+      \resumeItemListStart
+        \resumeItem{Proposed a low-cost replicable benchmark for robot learning with single-task continuous metrics and algorithm ability evaluation, and worked on its real-world deployment and reproducibility.}
+        \resumeItem{Contributed to ArtGS (IROS 2025), visual-physical modeling and manipulation of articulated objects with 3D Gaussian Splatting.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------HONORS-----------
+\section{Honors \& Awards}
+  \resumeSubHeadingListStart
+    \resumeGroup{Scholarship}
+      \resumeItemListStart
+        \resumeItem{2024 Zhiyuan Honorary Scholarship (\textbf{Top 2\%} in SJTU)}
+        \resumeItem{2023 Academic Excellence Scholarship}
+        \resumeItem{2023 Zhiyuan Honorary Scholarship (\textbf{Top 2\%} in SJTU)}
+        \resumeItem{2022 Zhiyuan Honorary Scholarship (\textbf{Top 2\%} in SJTU)}
+      \resumeItemListEnd
+    \resumeGroup{Awards}
+      \resumeItemListStart
+        \resumeItem{2024 MCM/ICM Meritorious Award}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TEACHING-----------
+\section{Teaching Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Data Structure, SJTU}{}{Teaching Assistant of Professor \ulink{https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=78}{Huiyu Weng}}{Feb. 2023 - June 2024}
+    \resumeSubheading{Computer Programming, SJTU}{}{Teaching Assistant of Professor \ulink{https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=78}{Huiyu Weng}}{Sept. 2023 - Jan. 2024}
+    \resumeText{Gave lectures, helped students debug code, and created exam questions.}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+  \resumeSubHeadingListStart
+    \item \small\textbf{Programming Languages}: C++, Python, Java, Rust, Golang, Verilog
+    \item \small\textbf{Languages}: Mandarin (native); English (EPT: \textbf{Top 10} in SJTU; TOEFL: \textbf{111}, R 30, L 30, S 24, W 27)
+  \resumeSubHeadingListEnd
+
+\end{document}

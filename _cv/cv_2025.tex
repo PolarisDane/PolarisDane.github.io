@@ -1,0 +1,118 @@
+%-------------------------
+% Reproduction of the CV published until Nov 2026 (files/CV.pdf, Mar 2025 version).
+% Kept for reference; the current CV is cv.tex.
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+\input{preamble}
+\addtolength{\topmargin}{-36pt} % the original sat almost at the top edge of the page
+
+\begin{document}
+
+%----------HEADING----------
+\vspace*{6pt}
+\begin{center}
+    \textbf{\Huge Yixing Chen} \\ \vspace{6pt}
+    \small \faGithub\ \ulink{https://github.com/PolarisDane}{github.com/PolarisDane} \quad
+    \faEnvelope\ \ulink{mailto:polaris_dane@sjtu.edu.cn}{polaris\_dane@sjtu.edu.cn}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Shanghai Jiao Tong University (SJTU)}{Shanghai China}
+      {Bachelor of Computer Science}{Sept. 2022 - June. 2026(expected)}
+      \resumeItemListStart
+        \resumeItem{Member of ACM Honor Class, an elite CS program for top 5\% talented students}
+        \resumeItem{GPA: 3.9}
+        \resumeItem{Selected Core Courses: Computer Vision (100), Machine Learning (96), Linear Algebra (H) (95), Design and Analysis of Algorithms (95), Programming Practice (99), Information Theory (98), etc.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Machine Vision and Intelligence Group, SJTU}{Shanghai, China}
+      {Research Assistant, advised by Prof. \ulink{https://dirtyharrylyl.github.io/}{Yonglu Li} and Prof. \ulink{https://www.mvig.org/}{Cewu Lu}}{June. 2024 - Present}
+      \resumeText{Research Topic: Dexterous hand manipulation, Imitation learning, and Reinforcement learning.}
+      \resumeItemListStart
+        \resumeItem{I propose a low-cost replicable benchmark for robot learning with single task continuous metric and algorithm ability evaluation.}
+        \resumeItem{I'm currently working on real deployment of the benchmark and testing its reproducibility.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\href{https://polarisdane.github.io/KETA/}{\textbf{KETA: Kinematic-Phrases-Enhanced Text-to-Motion Generation via Fine-grained Alignment}}}{}
+      \resumeItemListStart
+        \resumeItem{Submitted to International Joint Conference on Neural Networks(IJCNN) 2025 as co-first author.}
+        \resumeItem{Proposed a method on motion generation through aligning kinematic phrases and decomposed text to improve the temporal and spatial order of generated motion in a plug and play fashion.}
+      \resumeItemListEnd
+      \vspace{-6pt}
+    \resumeProjectHeading
+      {\href{https://github.com/PolarisDane/Mx-Compiler}{\textbf{Compiler for Mx Language}} $|$ \emph{Java}}{}
+      \resumeText{A ANTLR-4 based compiler that translates Mx$^*$ language (which is a C++ and Java like language) into RV32I Assembly. Designed based on LLVM IR and many optimizations are added for better performance.}
+    \resumeProjectHeading
+      {\href{https://github.com/PolarisDane/RISC-V-CPU}{\textbf{RISC-V Tomasulo CPU}} $|$ \emph{Verilog}}{}
+      \resumeText{A Tomasulo structure RISC-V CPU with 1-cycle ICache. Successfully generated bitstream with Vivado and programmed onto FPGA board.}
+    \resumeProjectHeading
+      {\href{https://github.com/PolarisDane/Lenrek-SO}{\textbf{Rust Kernel}} $|$ \emph{Rust}}{}
+      \resumeText{A toy operating system kernel implemented in Rust with privileged mode according to RISC-V specification, process scheduler, etc.}
+    \resumeProjectHeading
+      {\href{https://github.com/PolarisDane/PPCA-2023-Network}{\textbf{SOCKS5 Proxy}} $|$ \emph{Golang}}{}
+      \resumeText{A internet server that acts as a SOCKS5 proxy under TCP and UDP protocols. TLS hijack also implemented under trusted certificate.}
+    \resumeProjectHeading
+      {\textbf{An Efficient Algorithm for Semi-supervised Learning} $|$ \emph{Python}}{}
+      \resumeText{An algorithm for semi-supervised learning with 20\% improved performance compared to traditional mean teacher method and accelerated with a designed module. The project was awarded one of the best papers in the course (2nd place).}
+  \resumeSubHeadingListEnd
+
+%-----------HONORS-----------
+\section{Honors \& Awards}
+  \resumeSubHeadingListStart
+    \resumeGroup{Scholarship}
+      \resumeItemListStart
+        \resumeItem{2024 Zhiyuan Honorary Scholarship (\textbf{Top 2\%} in SJTU)}
+        \resumeItem{2023 Academic Excellence Scholarship}
+        \resumeItem{2023 Zhiyuan Honorary Scholarship (\textbf{Top 2\%} in SJTU)}
+        \resumeItem{2022 Zhiyuan Honorary Scholarship (\textbf{Top 2\%} in SJTU)}
+      \resumeItemListEnd
+    \resumeGroup{Awards}
+      \resumeItemListStart
+        \resumeItem{2024 MCM/ICM Meritorious Award}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TEACHING-----------
+\section{Teaching Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Data Structure}{}{Teaching Assistant of Professor \ulink{https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=78}{Huiyu Weng}}{Feb. 2023 - Present}
+    \resumeSubheading{Computer Programming}{}{Teaching Assistant of Professor \ulink{https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=78}{Huiyu Weng}}{Sept. 2023 - Jan. 2024}
+    \resumeText{Role as teaching assistant: Giving lectures, help on code debugging and , creating exam questions, etc.}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+  \resumeSubHeadingListStart
+    \item \small\textbf{Programming Languages}: C++, Python, Java, Rust, Golang, Verilog
+    \item \small\textbf{Language:}
+      \resumeItemListStart
+        \resumeItem{Mandarin (native)}
+        \resumeItem{English \textbf{(EPT: Top 10 in SJTU. TOEFL: 111, R 30, L 30, S 24, W 27)}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------REFERENCE-----------
+\section{Reference}
+  \resumeSubHeadingListStart
+    \item \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{Prof. Yong Yu} & \textit{\small Shanghai Jiao Tong University} \\
+    \end{tabular*} \\ yyu@apex.sjtu.edu.cn
+    \item \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{Prof. Yonglu Li} & \textit{\small Shanghai Jiao Tong University} \\
+    \end{tabular*} \\ yonglu\_li@sjtu.edu.cn
+  \resumeSubHeadingListEnd
+
+\end{document}
